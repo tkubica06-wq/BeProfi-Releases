@@ -1,0 +1,3 @@
+- Další aktualizace můžete stáhnout přímo v BeProfi. Pro přechod ze sestavení 2 otevřete toto APK a potvrďte aktualizaci.
+- Spodní záložky se už nepřekrývají s navigací Androidu.
+- Dosavadní funkce a uložená data zůstanou při aktualizaci zachovány.
